@@ -1,2 +1,1 @@
-# ESSEC-SBA-C1
-Acervo de resoluções dos exercícios do curso "Foundations of strategic business analytics," parte da especialização em Strategic Business Analytics da ESSEC Business School.
+Disponibilizo aqui as minhas resoluções dos exercícios, quizzes e testes práticos do curso _Foundations of strategic business analytics_, paret da especialização em _Strategic Business Analytics_ da ESSEC Business School.  As resoluções encontram-se na pasta "src" e estão divididas por módulo, onde "M1" denota o primeiro módulo, "M2" o segundo, etc.
